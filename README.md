@@ -69,3 +69,8 @@ Developed as an academic Java project.
 
 ### Products Page
 ![Products Page](products.png)
+
+
+### 📝 Registration Page
+
+![Registration Page](registration.png)
