@@ -62,3 +62,10 @@ Developed as an academic Java project.
 ---
 
 **Thank you for visiting this project!**
+## Project Screenshots
+
+### Login Page
+![Login Page](login.png)
+
+### Products Page
+![Products Page](products.png)
